@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 164" width="1040" height="164" role="img" aria-label="I don't just write code. I turn imagination into visual experiences. Welcome to TANYA.EXE.">
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04060D"/>
+      <stop offset="50%" stop-color="#0B0F1F"/>
+      <stop offset="100%" stop-color="#140818"/>
+    </linearGradient>
+    <linearGradient id="ftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2A6D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="164" rx="12" fill="url(#ftBg)" stroke="#1D2E48" stroke-width="1"/>
+  <rect x="0" y="0" width="1040" height="3" fill="url(#ftLine)"/>
+
+  <text x="520" y="42" text-anchor="middle" fill="#64748B" font-family="'SF Mono', Menlo, monospace" font-size="10.5" letter-spacing="2.8">// END_OF_TRANSMISSION //</text>
+  <text x="520" y="82" text-anchor="middle" fill="#F8FAFC" font-family="'Avenir Next', Helvetica, sans-serif" font-size="21" font-weight="800" letter-spacing="1.2">I DON'T JUST WRITE CODE. I TURN IMAGINATION INTO VISUAL EXPERIENCES.</text>
+
+  <rect x="374" y="102" width="292" height="34" rx="17" fill="#071322" stroke="#00F5FF" stroke-width="1.2"/>
+  <text x="520" y="123" text-anchor="middle" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="2.4">WELCOME TO TANYA.EXE</text>
+</svg>

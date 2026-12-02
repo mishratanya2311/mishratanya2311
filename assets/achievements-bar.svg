@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 120" width="1040" height="120" role="img" aria-label="Verified GitHub Achievements: Starstruck and YOLO">
+  <defs>
+    <linearGradient id="achBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="120" rx="10" fill="url(#achBg)" stroke="#1A2E47" stroke-width="1"/>
+  <text x="28" y="34" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="2">VERIFIED GITHUB ACHIEVEMENTS // PROFILE BADGES</text>
+  <text x="1012" y="34" text-anchor="end" fill="#39FF88" font-family="'SF Mono', Menlo, monospace" font-size="10">● VERIFIED ON GITHUB.COM/MISHRATANYA2311</text>
+
+  <!-- Starstruck Medal -->
+  <rect x="28" y="48" width="474" height="54" rx="8" fill="#0A1222" stroke="#2D3D5C" stroke-width="1"/>
+  <circle cx="62" cy="75" r="18" fill="#1E1B4B" stroke="#FACC15" stroke-width="1.6"/>
+  <text x="62" y="81" text-anchor="middle" fill="#FACC15" font-size="18">★</text>
+  <text x="94" y="70" fill="#F8FAFC" font-family="'Avenir Next', Helvetica, sans-serif" font-size="15" font-weight="700">STARSTRUCK</text>
+  <text x="94" y="89" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="10.5">Created repositories starred by the GitHub community</text>
+
+  <!-- YOLO Medal -->
+  <rect x="538" y="48" width="474" height="54" rx="8" fill="#0A1222" stroke="#2D3D5C" stroke-width="1"/>
+  <circle cx="572" cy="75" r="18" fill="#2A0F24" stroke="#FF2A6D" stroke-width="1.6"/>
+  <text x="572" y="80" text-anchor="middle" fill="#FF2A6D" font-family="'SF Mono', Menlo, monospace" font-size="13" font-weight="700">⚡</text>
+  <text x="604" y="70" fill="#F8FAFC" font-family="'Avenir Next', Helvetica, sans-serif" font-size="15" font-weight="700">YOLO</text>
+  <text x="604" y="89" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="10.5">Shipped fearlessly — merged pull request without review</text>
+</svg>

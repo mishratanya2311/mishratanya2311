@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 385" width="1040" height="385" role="img" aria-label="My Creative Weapons — Verified Technology Arsenal">
+  <defs>
+    <linearGradient id="arsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#0D0817"/>
+    </linearGradient>
+    <pattern id="arsGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0E1729" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1040" height="385" rx="12" fill="url(#arsBg)"/>
+  <rect width="1040" height="385" rx="12" fill="url(#arsGrid)"/>
+  <rect x="1" y="1" width="1038" height="383" rx="11" fill="none" stroke="#1A2C44" stroke-width="1"/>
+  <path d="M1 22 L1 1 L22 1 M1018 1 L1039 1 L1039 22 M1 363 L1 384 L22 384 M1018 384 L1039 384 L1039 363" fill="none" stroke="#00F5FF" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="32" y="38" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2.4">SEC.04 // EQUIPMENT INVENTORY</text>
+  <text x="1008" y="38" text-anchor="end" fill="#64748B" font-family="'SF Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4">VERIFIED FROM SOURCE CODE</text>
+  <text x="32" y="74" fill="#F8FAFC" font-family="'Avenir Next', Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="1.4">MY CREATIVE WEAPONS.</text>
+
+  <!-- Bay 01: WEB DEVELOPMENT -->
+  <rect x="26" y="98" width="486" height="144" rx="10" fill="#070C17" stroke="#16354E" stroke-width="1"/>
+  <circle cx="46" cy="122" r="4" fill="#00F5FF"/>
+  <text x="58" y="126" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">01 // WEB DEVELOPMENT</text>
+  <text x="496" y="126" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, monospace" font-size="10">05 MODULES</text>
+  
+    <g>
+      <rect x="42" y="148" width="124" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="42" y="154" width="3" height="20" rx="1.5" fill="#00F5FF"/>
+      <text x="56" y="168" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11">◇</text>
+      <text x="72" y="168" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">HTML5</text>
+    </g>
+    
+    <g>
+      <rect x="176" y="148" width="118" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="176" y="154" width="3" height="20" rx="1.5" fill="#00F5FF"/>
+      <text x="190" y="168" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11">◇</text>
+      <text x="206" y="168" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">CSS3</text>
+    </g>
+    
+    <g>
+      <rect x="304" y="148" width="152" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="304" y="154" width="3" height="20" rx="1.5" fill="#00F5FF"/>
+      <text x="318" y="168" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11">⚡</text>
+      <text x="334" y="168" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">JavaScript</text>
+    </g>
+    
+    <g>
+      <rect x="42" y="190" width="168" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="42" y="196" width="3" height="20" rx="1.5" fill="#00F5FF"/>
+      <text x="56" y="210" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11">▣</text>
+      <text x="72" y="210" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">HTML Canvas</text>
+    </g>
+    
+    <g>
+      <rect x="220" y="190" width="120" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="220" y="196" width="3" height="20" rx="1.5" fill="#00F5FF"/>
+      <text x="234" y="210" fill="#00F5FF" font-family="'SF Mono', Menlo, monospace" font-size="11">✦</text>
+      <text x="250" y="210" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">SVG</text>
+    </g>
+    
+
+  <!-- Bay 02: CREATIVE CODING -->
+  <rect x="528" y="98" width="486" height="144" rx="10" fill="#090A18" stroke="#362254" stroke-width="1"/>
+  <circle cx="548" cy="122" r="4" fill="#C084FC"/>
+  <text x="560" y="126" fill="#C084FC" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">02 // CREATIVE CODING</text>
+  <text x="998" y="126" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, monospace" font-size="10">05 MODULES</text>
+  
+    <g>
+      <rect x="554" y="148" width="126" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="554" y="154" width="3" height="20" rx="1.5" fill="#C084FC"/>
+      <text x="568" y="168" fill="#C084FC" font-family="'SF Mono', Menlo, monospace" font-size="11">⌘</text>
+      <text x="584" y="168" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">Python</text>
+    </g>
+    
+    <g>
+      <rect x="690" y="148" width="126" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="690" y="154" width="3" height="20" rx="1.5" fill="#C084FC"/>
+      <text x="704" y="168" fill="#C084FC" font-family="'SF Mono', Menlo, monospace" font-size="11">∑</text>
+      <text x="720" y="168" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">Manim</text>
+    </g>
+    
+    <g>
+      <rect x="826" y="148" width="134" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="826" y="154" width="3" height="20" rx="1.5" fill="#C084FC"/>
+      <text x="840" y="168" fill="#C084FC" font-family="'SF Mono', Menlo, monospace" font-size="11">▶</text>
+      <text x="856" y="168" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">Pygame</text>
+    </g>
+    
+    <g>
+      <rect x="554" y="190" width="132" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="554" y="196" width="3" height="20" rx="1.5" fill="#C084FC"/>
+      <text x="568" y="210" fill="#C084FC" font-family="'SF Mono', Menlo, monospace" font-size="11">⊞</text>
+      <text x="584" y="210" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">NumPy</text>
+    </g>
+    
+    <g>
+      <rect x="696" y="190" width="138" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="696" y="196" width="3" height="20" rx="1.5" fill="#C084FC"/>
+      <text x="710" y="210" fill="#C084FC" font-family="'SF Mono', Menlo, monospace" font-size="11">◎</text>
+      <text x="726" y="210" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">OpenCV</text>
+    </g>
+    
+
+  <!-- Bay 03: IMAGE PROCESSING & VIDEO -->
+  <rect x="26" y="258" width="486" height="104" rx="10" fill="#100811" stroke="#4D1E34" stroke-width="1"/>
+  <circle cx="46" cy="282" r="4" fill="#FF4D88"/>
+  <text x="58" y="286" fill="#FF4D88" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">03 // IMAGE PROCESSING &amp; VIDEO</text>
+  <text x="496" y="286" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, monospace" font-size="10">02 MODULES</text>
+  
+    <g>
+      <rect x="42" y="310" width="140" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="42" y="316" width="3" height="20" rx="1.5" fill="#FF4D88"/>
+      <text x="56" y="330" fill="#FF4D88" font-family="'SF Mono', Menlo, monospace" font-size="11">❖</text>
+      <text x="72" y="330" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">Pillow</text>
+    </g>
+    
+    <g>
+      <rect x="192" y="310" width="140" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="192" y="316" width="3" height="20" rx="1.5" fill="#FF4D88"/>
+      <text x="206" y="330" fill="#FF4D88" font-family="'SF Mono', Menlo, monospace" font-size="11">▶</text>
+      <text x="222" y="330" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">FFmpeg</text>
+    </g>
+    
+
+  <!-- Bay 04: DEVELOPMENT TOOLS -->
+  <rect x="528" y="258" width="486" height="104" rx="10" fill="#061110" stroke="#184734" stroke-width="1"/>
+  <circle cx="548" cy="282" r="4" fill="#39FF88"/>
+  <text x="560" y="286" fill="#39FF88" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">04 // DEVELOPMENT TOOLS</text>
+  <text x="998" y="286" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, monospace" font-size="10">03 MODULES</text>
+  
+    <g>
+      <rect x="554" y="310" width="112" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="554" y="316" width="3" height="20" rx="1.5" fill="#39FF88"/>
+      <text x="568" y="330" fill="#39FF88" font-family="'SF Mono', Menlo, monospace" font-size="11">⎇</text>
+      <text x="584" y="330" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">Git</text>
+    </g>
+    
+    <g>
+      <rect x="676" y="310" width="132" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="676" y="316" width="3" height="20" rx="1.5" fill="#39FF88"/>
+      <text x="690" y="330" fill="#39FF88" font-family="'SF Mono', Menlo, monospace" font-size="11">◈</text>
+      <text x="706" y="330" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">GitHub</text>
+    </g>
+    
+    <g>
+      <rect x="818" y="310" width="142" height="32" rx="6" fill="#0A1220" stroke="#1E324B" stroke-width="1"/>
+      <rect x="818" y="316" width="3" height="20" rx="1.5" fill="#39FF88"/>
+      <text x="832" y="330" fill="#39FF88" font-family="'SF Mono', Menlo, monospace" font-size="11">⌨</text>
+      <text x="848" y="330" fill="#E2E8F0" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">VS Code</text>
+    </g>
+    
+</svg>

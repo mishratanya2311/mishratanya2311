@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="08 Design — Work in Progress Experimental Sandbox">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#132238" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="#060A13"/>
+  <rect width="640" height="400" fill="url(#bpGrid)"/>
+  <rect x="8" y="8" width="624" height="384" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+  <path d="M8 26 L8 8 L26 8 M614 8 L632 8 L632 26 M8 374 L8 392 L26 392 M614 392 L632 392 L632 374" fill="none" stroke="#A855F7" stroke-width="2"/>
+
+  <!-- Animated radar / floral wireframe rings on right -->
+  <g transform="translate(462, 200)">
+    <circle r="112" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle r="80" fill="none" stroke="#A855F7" stroke-width="1.2" opacity="0.65">
+      <animate attributeName="r" values="76;84;76" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="48" fill="none" stroke="#00F5FF" stroke-width="1.2" stroke-dasharray="8 4" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="18" fill="#130D24" stroke="#FACC15" stroke-width="1.5"/>
+    <!-- Wireframe petals hint -->
+    <g stroke="#FACC15" stroke-width="0.9" fill="none" opacity="0.55">
+      <ellipse rx="14" ry="44" transform="rotate(0)"/>
+      <ellipse rx="14" ry="44" transform="rotate(30)"/>
+      <ellipse rx="14" ry="44" transform="rotate(60)"/>
+      <ellipse rx="14" ry="44" transform="rotate(90)"/>
+      <ellipse rx="14" ry="44" transform="rotate(120)"/>
+      <ellipse rx="14" ry="44" transform="rotate(150)"/>
+    </g>
+    <circle r="4" fill="#00F5FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Left blueprint specs -->
+  <rect x="28" y="28" width="186" height="24" rx="4" fill="#170E28" stroke="#7E22CE" stroke-width="1"/>
+  <circle cx="40" cy="40" r="3.5" fill="#FACC15">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="52" y="44" fill="#E9D5FF" font-family="'SF Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2">08 // WIP SANDBOX</text>
+
+  <text x="28" y="96" fill="#F8FAFC" font-family="'Avenir Next', Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="1">DESIGN</text>
+  <text x="28" y="122" fill="#A855F7" font-family="'SF Mono', Menlo, monospace" font-size="12">BRANCH: sunflower_design</text>
+
+  <rect x="28" y="138" width="76" height="3" fill="#A855F7"/>
+  <rect x="110" y="138" width="38" height="3" fill="#FACC15"/>
+
+  <text x="28" y="174" fill="#CBD5E1" font-family="'Avenir Next', Helvetica, sans-serif" font-size="13.5">Early-stage design experiment</text>
+  <text x="28" y="196" fill="#94A3B8" font-family="'Avenir Next', Helvetica, sans-serif" font-size="13.5">and creative staging repository.</text>
+  <text x="28" y="218" fill="#94A3B8" font-family="'Avenir Next', Helvetica, sans-serif" font-size="13.5">Currently initialized as an open</text>
+  <text x="28" y="240" fill="#94A3B8" font-family="'Avenir Next', Helvetica, sans-serif" font-size="13.5">sketchbook for visual studies.</text>
+
+  <rect x="28" y="274" width="266" height="46" rx="6" fill="#0B1120" stroke="#334155" stroke-width="1"/>
+  <text x="42" y="294" fill="#FACC15" font-family="'SF Mono', Menlo, monospace" font-size="10" font-weight="700">STATUS: WORK IN PROGRESS</text>
+  <text x="42" y="310" fill="#64748B" font-family="'SF Mono', Menlo, monospace" font-size="9.5">AWAITING NEXT DESIGN ITERATION...</text>
+
+  <text x="28" y="366" fill="#64748B" font-family="'SF Mono', Menlo, monospace" font-size="10">REPO: mishratanya2311/design</text>
+</svg>
